@@ -1,0 +1,118 @@
+{
+  "source": "https://www.rolimons.com",
+  "fetchedAt": "2026-12-28T18:35:36.497Z",
+  "icons": [
+    {
+      "id": "trade-ads",
+      "sha256": "4137a8f2c8b71cf3e8ecb472abaaf12fe233dcdea115c740e344260ca929d475"
+    },
+    {
+      "id": "ugc-limiteds",
+      "sha256": "095931a51d43fd52b29ed654bf6d12e7cc756e784ef21093615fec86c05b5853"
+    },
+    {
+      "id": "new-ugc-items",
+      "sha256": "095931a51d43fd52b29ed654bf6d12e7cc756e784ef21093615fec86c05b5853"
+    },
+    {
+      "id": "new-ugc-emotes",
+      "sha256": "095931a51d43fd52b29ed654bf6d12e7cc756e784ef21093615fec86c05b5853"
+    },
+    {
+      "id": "new-ugc-makeup",
+      "sha256": "095931a51d43fd52b29ed654bf6d12e7cc756e784ef21093615fec86c05b5853"
+    },
+    {
+      "id": "free-ugc-limiteds",
+      "sha256": "9b8f59ccb8cac9d564e49bf42c82a4eda52a50157468ccbf17452f4c1bca8892"
+    },
+    {
+      "id": "deleted-ugc-items",
+      "sha256": "68c0f7788bc8d771343d33cbcf00eed0eac65c5a647a32d26b1c7fe647850204"
+    },
+    {
+      "id": "deleted-ugc-limiteds",
+      "sha256": "68c0f7788bc8d771343d33cbcf00eed0eac65c5a647a32d26b1c7fe647850204"
+    },
+    {
+      "id": "ugc-limiteds-game",
+      "sha256": "258a303e3b52bb77be295595172c08ecda749e92dc7ff0b4fbe16e95004f6da0"
+    },
+    {
+      "id": "game-catalog",
+      "sha256": "e1c82e4b9bb5e78b75b40a93a72e98eaad29c9f817a6a8c2601a1e3fe1a74556"
+    },
+    {
+      "id": "game-table",
+      "sha256": "da27327e36b7d6bbaf3e2d7928f149f370787e07db2a31170d14b9362d509600"
+    },
+    {
+      "id": "promotion-rates",
+      "sha256": "fa2f19194b18979f19460e89175ff8b90b83331d27f599e90e292161c9acb952"
+    },
+    {
+      "id": "request-game",
+      "sha256": "fc68c8a01a4b56504a537f00f1d70eb9e78df049378ecf6afa8207505efa2480"
+    },
+    {
+      "id": "developer-community-staff",
+      "sha256": "b0f3021152df19d9269a7819f07e72f07a1ac13c1d2cfcb763524181b0e11afa"
+    },
+    {
+      "id": "my-profile",
+      "sha256": "9583e75407910e38be0518c89538f37c94b2ba0796e6cf1a4e504c925c09a509"
+    },
+    {
+      "id": "create-trade-ad",
+      "sha256": "4137a8f2c8b71cf3e8ecb472abaaf12fe233dcdea115c740e344260ca929d475"
+    },
+    {
+      "id": "my-trade-ads",
+      "sha256": "9b25d85026b2e37ad653cebc71c42500dec5dd89e62b0591e74b53a32dee919b"
+    },
+    {
+      "id": "trade-settings",
+      "sha256": "6195c4483033c520a6d84c4044e0a26262ca731fa89d38c60a7054af1666b17e"
+    },
+    {
+      "id": "logout",
+      "sha256": "df10bc8b9b1346de7da6f4a5f1b7426a0162f02c0c111b5a381c1c16725ead47"
+    },
+    {
+      "id": "external",
+      "sha256": "d1714d953c1eec4543e1dc8e27601819c8a42028534c742a17d3af4b01e4c61d"
+    },
+    {
+      "id": "history",
+      "sha256": "f89a6a2a4ebe9eadd7ad44ce33002851bea06f2c4986418db5c8fa5b172ae57e"
+    },
+    {
+      "id": "send-trade",
+      "sha256": "ee889bab47e588e5af9e529bdbb73779abb89df87e83f30607d53aae318b0391"
+    },
+    {
+      "id": "value",
+      "sha256": "9cebecd43053b3fff430059486f22121d97cad376dd6e690188e2de6d946129a"
+    },
+    {
+      "id": "rap",
+      "sha256": "ecc8e80c8a369fa4cc92d178f5b3c4d82bf51f907cc316bfddf19e8a83d396a0"
+    },
+    {
+      "id": "collectibles",
+      "sha256": "fbc91e299b9ca2fd1b7d6f9d401f30e5b676315843dd5f781ba6ce5e829d3a6b"
+    },
+    {
+      "id": "rank",
+      "sha256": "f7f6a89058c53d47c065c9120b49aab4b7b943531a756851c633bc4a3416d8be"
+    },
+    {
+      "id": "status",
+      "sha256": "98ea723499a3a8e8c3573dce4331449f96eac3a810206cf3418921564a2706b8"
+    },
+    {
+      "id": "previous-names",
+      "sha256": "e88727e8e9e774ce7fe4d668e9785b4918489559f8bdf379f97c773e28bd0a90"
+    }
+  ]
+}

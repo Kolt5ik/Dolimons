@@ -1,0 +1,327 @@
+{
+  "source": "https://www.rolimons.com",
+  "fetchedAt": "2026-12-28T18:19:42.731Z",
+  "badges": [
+    {
+      "id": "contributor",
+      "name": "Contributor",
+      "description": "Contribute something substantial to Rolimon's such as content, artwork, or code used by the site or Discord server",
+      "sha256": "4c06c7bb0085f238807c570664c28787e8ed403ffa505ea8cc6d2055379292d2"
+    },
+    {
+      "id": "sword-fighting-champion",
+      "name": "Sword Fighting Champion",
+      "description": "Win a Rolimon's sword fighting tournament hosted in our Discord server",
+      "sha256": "077eb0f32e378661f52027be259b551684df59e18e9e296a8d1e634f92e0ce9c"
+    },
+    {
+      "id": "roli-award-winner",
+      "name": "Roli Award Winner",
+      "description": "Win a Roli Award during our annual Roli Award ceremony hosted in our Discord server",
+      "sha256": "bd3d1a1e583707ecc0fe5cc9468a1dd485797677ae11df29f47ecd59a6b89b81"
+    },
+    {
+      "id": "roli-award-nominee",
+      "name": "Roli Award Nominee",
+      "description": "Get nominated for a Roli Award during our annual Roli Award ceremony hosted in our Discord server",
+      "sha256": "e0590806b2616385f4530c0e2509ccef603691f8838aa97cd21e6a28877f9f09"
+    },
+    {
+      "id": "event-winner",
+      "name": "Event Winner",
+      "description": "Win an event hosted in our Discord server, such as an outfit competition or art competition",
+      "sha256": "11ba6d12c9955c94fe41ccdf7ebebddf5b2f0133651657ec02b653b8f290b01e"
+    },
+    {
+      "id": "game-night-winner",
+      "name": "Game Night Winner",
+      "description": "Win a game night event hosted in our Discord server",
+      "sha256": "a0f77b00f1bbb70fd29bc6ddcf996169f759905f086c2068335d1d8c41e5b0fc"
+    },
+    {
+      "id": "booster",
+      "name": "Booster",
+      "description": "Use your Discord Nitro Boost on the Rolimon's Discord Server then claim the badge in our Support Server",
+      "sha256": "ffca6f4ae7760b8f5373f00124620ce81c68f044677d5c0361063e230cea3525"
+    },
+    {
+      "id": "roligang",
+      "name": "Roligang",
+      "description": "Join the official Rolimon's Group on Roblox",
+      "sha256": "022612e2907d275f0a26e9da281871b4682e8dc152b1ea5cb52ed435b9d5b234"
+    },
+    {
+      "id": "boundless-trader",
+      "name": "Boundless Trader",
+      "description": "Create 10,000 trade ads",
+      "sha256": "68a52fd70f0c353f9962495047b772e632a96689e46ab7be9969e8280ed36eae"
+    },
+    {
+      "id": "active-trader",
+      "name": "Active Trader",
+      "description": "Create 1,000 trade ads",
+      "sha256": "f6959e4db073274dabd0cf2df0ab1cc973ccf6598df80e8e83b5d4ea6c664053"
+    },
+    {
+      "id": "frequent-trader",
+      "name": "Frequent Trader",
+      "description": "Create 100 trade ads",
+      "sha256": "c28dcaf3d0cf5f002b5f8779fa8165d200d2173b873cde5be8aad79a3544b509"
+    },
+    {
+      "id": "trade-advertiser",
+      "name": "Trade Advertiser",
+      "description": "Create 10 trade ads",
+      "sha256": "bff97b89f15ba1739c5e13d73fbf3730fa119292b6041c3f594a8d37aba2cf4d"
+    },
+    {
+      "id": "verified",
+      "name": "Verified",
+      "description": "Verify your account on the site",
+      "sha256": "666074be471e59ecaac4026c9faaec375abbe09d14ae4931a117fdd856bf6d14"
+    },
+    {
+      "id": "value-20m",
+      "name": "20M+",
+      "description": "Own an inventory of limiteds worth at least twenty million total value",
+      "sha256": "5caa4e76cc0eca1ed7dff21ecf785f7bcec28f17fd3651a175f26b3dc55ccb71"
+    },
+    {
+      "id": "value-10m",
+      "name": "10M+",
+      "description": "Own an inventory of limiteds worth at least ten million total value",
+      "sha256": "be113ba0fb6973430edc1b8234faba59a932895f384a354bcc770b06325cc55d"
+    },
+    {
+      "id": "value-5m",
+      "name": "5M+",
+      "description": "Own an inventory of limiteds worth at least five million total value",
+      "sha256": "d84643b49c99b0b97a0b87284c9ad33f3c724be394703775d06236f43d393523"
+    },
+    {
+      "id": "value-1m",
+      "name": "1M+",
+      "description": "Own an inventory of limiteds worth at least one million  total value",
+      "sha256": "80625066fdd58ef01ae83e74fefee7602c17ac47ef9fdbb641e906c8147417a7"
+    },
+    {
+      "id": "value-500k",
+      "name": "500K+",
+      "description": "Own an inventory of limiteds worth at least five hundred thousand total value",
+      "sha256": "133a2fbdaadbb7a7e1c69b901d7fdbcf849eb055f8c5916c3dc2e1fb1faa6d21"
+    },
+    {
+      "id": "value-100k",
+      "name": "100K+",
+      "description": "Own an inventory of limiteds worth at least one hundred thousand total value",
+      "sha256": "eb7e00f52550a96c48d9b3d7210c3db6dba1c79e76b2089eedeb8defc44b8f0c"
+    },
+    {
+      "id": "lucky-cat",
+      "name": "Lucky Cat",
+      "description": "Own the Lucky Cat item",
+      "sha256": "a6b3d4731aa2dab924831127985b2cd57d49d77e7644c9678b8a19c5033ea49e"
+    },
+    {
+      "id": "serial-1",
+      "name": "Serial #1",
+      "description": "Own a serial #1 limited",
+      "sha256": "ca1c48775b1c8d65827fa657de1d1a71b389ae84fb42084fee71912d4138db12"
+    },
+    {
+      "id": "l337",
+      "name": "L337",
+      "description": "Own a serial #1337 limited",
+      "sha256": "e686e3e84fa2e8aeafbb3b515ffd415d6229447d0a2681e404f411f55c53b98a"
+    },
+    {
+      "id": "sequential-serial",
+      "name": "Sequential Serial",
+      "description": "Own a limited with serial #123, #1234 or #12345",
+      "sha256": "a841d1da93264b70e7291cfd734cb82265904d5bd3004ad60f28e15f376bfdcf"
+    },
+    {
+      "id": "low-serial",
+      "name": "Low Serial",
+      "description": "Own a limited with a serial less than #10",
+      "sha256": "5a202c3ed4414a3f22f7dfd058ee00d10911f755d185b544fbbf7c8ebe6260a6"
+    },
+    {
+      "id": "big-dominator",
+      "name": "Big Dominator",
+      "description": "Own one of the bigger limited domini (Emp, Frig, Astra, Inf, Pittacium, Aur, Messor or Rex)",
+      "sha256": "2e17b61306ac4795861efd0bf83e5043bc44c8e9ea978e6acdac670c012fdba3"
+    },
+    {
+      "id": "dominator",
+      "name": "Dominator",
+      "description": "Own any limited dominus",
+      "sha256": "bb2b1d47968d49a0f41428343bd710496cca9d7afba1f5ae6c2b9d58b328b706"
+    },
+    {
+      "id": "sparkly",
+      "name": "Sparkly",
+      "description": "Own a limited sparkle time fedora",
+      "sha256": "e765ca2ad1d9c2b24c5ee662c8af4a0bff7e1ef97669c0e5c02f7fb6e05cef3f"
+    },
+    {
+      "id": "federated",
+      "name": "Federated",
+      "description": "Own a valued federation item",
+      "sha256": "5a16ccc3c050eace002666dd32b34e795263c8148dc397532c8f93933e922a66"
+    },
+    {
+      "id": "enduring",
+      "name": "Enduring",
+      "description": "Own a limited immortal sword",
+      "sha256": "85ff0a3a87a52638c5b03ada752f0e16beb6f243ce481311443e64a5c7622be1"
+    },
+    {
+      "id": "epic-blade-collector",
+      "name": "Epic Blade Collector",
+      "description": "Own the epic katana set (Blue, Crimson, Golden, Iris, Jade, Ocherous)\nKatana poses when",
+      "sha256": "0f63dee2fc91afab98eccff0fb08805d30088baab915eb9bbb422b9e15fbdd93"
+    },
+    {
+      "id": "evening-royalty",
+      "name": "Evening Royalty",
+      "description": "Own a limited king of the night item",
+      "sha256": "ea03bb661ec3158085c6a3e0173bec4ba804c3692cfc990b11c6553eb4fec55c"
+    },
+    {
+      "id": "noobie",
+      "name": "Noobie",
+      "description": "Own 15 noob items (Noob Attacks, Noob Assists, Pocket Pals, Bag O' Noobs)",
+      "sha256": "8a81d871e55ca3580ae9f1f14ff05896cad1d6432c79adac95536328ea8f3aa1"
+    },
+    {
+      "id": "noob",
+      "name": "Noob",
+      "description": "Own 5 noob items (Noob Attacks, Noob Assists, Pocket Pals, Bag O' Noobs)",
+      "sha256": "23afbbd2b086b5fff3168f79aa19971e9e91a11c76ce723b0b129ae2d0d3c46e"
+    },
+    {
+      "id": "rare-supremist",
+      "name": "Rare Supremist",
+      "description": "Own 10 rare limiteds",
+      "sha256": "b4d071f94f7bd728c38026fb7c63953fd2f0129d7fab11fd9ec47c1de70b3be6"
+    },
+    {
+      "id": "rare-enthusiast",
+      "name": "Rare Enthusiast",
+      "description": "Own 3 rare limiteds",
+      "sha256": "b57bf914915c29fc2c6b53b8b9b5844c8f069c9a63e25b11b6ab0c60096599af"
+    },
+    {
+      "id": "rare-owner",
+      "name": "Rare Owner",
+      "description": "Own a rare limited",
+      "sha256": "07e5eaa0ff593698bdbbcdd8081658097206c9e61e6e82671bea35a643449c9f"
+    },
+    {
+      "id": "uncontrollable-addiction",
+      "name": "Uncontrollable Addiction",
+      "description": "Own 50% of an item's available copies (item must have 2+ available copies)",
+      "sha256": "62b413f83f3532e96b989d99a4c8b4cf4528e45bd1396a37c90a1b47d512159e"
+    },
+    {
+      "id": "unhealthy-obsession",
+      "name": "Unhealthy Obsession",
+      "description": "Own 25% of an item's available copies (item must have 2+ available copies)",
+      "sha256": "31614bd511a267d6e68889e9a3c364ec1408104fd9beac83c807bffcb2cb3c1b"
+    },
+    {
+      "id": "modest-enthusiasm",
+      "name": "Modest Enthusiasm",
+      "description": "Own 10% of an item's available copies (item must have 2+ available copies)",
+      "sha256": "25dcef44e8677e6e7fbd0f41696a4185f0be71bae624ec2542e99367e25e1d3b"
+    },
+    {
+      "id": "mega-hoarder",
+      "name": "Mega Hoarder",
+      "description": "Own 100 of one item",
+      "sha256": "f71be9e3e045f5687abdad17acff8b768815d7f84564f966ba6d2f74a6b56f69"
+    },
+    {
+      "id": "hoarder",
+      "name": "Hoarder",
+      "description": "Own 50 of one item",
+      "sha256": "3d97fdf7a262105c9fe0bb711d551d362e15a8715016ccb98249807bc7943a18"
+    },
+    {
+      "id": "mini-hoarder",
+      "name": "Mini Hoarder",
+      "description": "Own 10 of one item",
+      "sha256": "fe2f578f94d64da108f6d7cbba64cec9a21cf99d9efbdaaccbe61b502eabb20e"
+    },
+    {
+      "id": "incurable-collector",
+      "name": "Incurable Collector",
+      "description": "Own at least 1000 limiteds",
+      "sha256": "e25fb34f4cc56798698cd180417b6a89f94a3c41985554ab1eebba4ed5fa368a"
+    },
+    {
+      "id": "devout-collector",
+      "name": "Devout Collector",
+      "description": "Own at least 100 limiteds",
+      "sha256": "5497be66031926d1cd8f8ea14436d239c0df2d286dfcf3fd6d1dbb2fb9e7ec87"
+    },
+    {
+      "id": "collector",
+      "name": "Collector",
+      "description": "Own at least 10 limiteds",
+      "sha256": "0e2398aa3c61bca1d79942b8e3ddd58fd4bd3f45bc99fc4885134190ddd3feb2"
+    },
+    {
+      "id": "accessorized",
+      "name": "Accessorized",
+      "description": "Own a limited from each asset type (Hat, Face, Gear, Hair Accessory, etc.)",
+      "sha256": "5d182b6737f2f6debd650fbd6d21bc4f117e0b190d504dd66c9cd9f687d6dc7c"
+    }
+  ],
+  "medal": {
+    "sha256": "6ece829e01e029f6b4752fd6a042f67745762a358f05d089e0cd51aacd5130fd"
+  },
+  "navigation": [
+    {
+      "id": "trading",
+      "sha256": "49815ef2283187574426949c4b274271417fec04126e249d32315dcf3e1633af"
+    },
+    {
+      "id": "catalog",
+      "sha256": "a74c785ed5a55ada10264edeee9ed835d39e56da07e621251eed8d9905f6e30a"
+    },
+    {
+      "id": "ugc",
+      "sha256": "79e1f0c3a063f6521abc0faffc5b513d03c20ac17a19755a052f175523c12181"
+    },
+    {
+      "id": "players",
+      "sha256": "eb4430a9e625e9626d0b8acdb269a8a62e38a46dafe155e3ec3416594ba4717b"
+    },
+    {
+      "id": "games",
+      "sha256": "258a303e3b52bb77be295595172c08ecda749e92dc7ff0b4fbe16e95004f6da0"
+    },
+    {
+      "id": "groups",
+      "sha256": "88b66e1fc1aaa87fe2a22547250953b131faf517cfc427b5f87f6cb07c0478a4"
+    },
+    {
+      "id": "deals",
+      "sha256": "d2a832d6456a1b9575ed2551ef30c15051ded45491caef35d042e8fefc86a911"
+    },
+    {
+      "id": "search",
+      "sha256": "b2097978d8ed65dae70c0aafa666e0bc18349b652debc059e72e6787dc01a269"
+    },
+    {
+      "id": "more",
+      "sha256": "c3464f6d5357aa64c1e079ff5aa7b9353339aacc4cb16d2db9fc5222466781e3"
+    },
+    {
+      "id": "rolibadges",
+      "sha256": "a4de6bf9e1a283c583caa68947b55e63f455bf580418070b49259fa6b8bf50f0"
+    }
+  ]
+}

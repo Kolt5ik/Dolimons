@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#272b30">
+  <meta name="description" content="Dolimons — an independent Roblox collectible portfolio simulator. Build a virtual collection, explore item valuations and create your own profile.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://*.rbxcdn.com; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Limiteds Catalog · Dolimons</title>
+  <link rel="icon" href="./assets/favicon.svg?v=dolimons-d" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./js/app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#/catalog" aria-label="Dolimons home">
+        <img src="./assets/dolimons-logo.svg" width="33" height="44" alt="">
+      </a>
+      <div class="nav-links">
+        <a class="nav-item reference-only" href="#/blank/trading"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#trading"></use></svg><span>Trading</span></a>
+        <a class="nav-item" href="#/catalog" data-route="catalog"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#catalog"></use></svg><span>Catalog</span></a>
+        <details class="nav-menu ugc-menu">
+          <summary class="nav-item"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#ugc"></use></svg><span>UGC</span></summary>
+          <div class="nav-dropdown">
+            <a href="#/ugc?limited=1"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#ugc-limiteds"></use></svg>UGC Limiteds</a>
+            <a href="#/ugc"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#new-ugc-items"></use></svg>New UGC Items</a>
+            <a href="#/blank/new-ugc-emotes"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#new-ugc-emotes"></use></svg>New UGC Emotes</a>
+            <a href="#/blank/new-ugc-makeup"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#new-ugc-makeup"></use></svg>New UGC Makeup</a>
+            <a href="#/blank/free-ugc-limiteds"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#free-ugc-limiteds"></use></svg>Free UGC Limiteds</a>
+            <a href="#/blank/deleted-ugc-items"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#deleted-ugc-items"></use></svg>Deleted UGC Items</a>
+            <a href="#/blank/deleted-ugc-limiteds"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#deleted-ugc-limiteds"></use></svg>Deleted UGC Limiteds</a>
+            <a href="#/blank/ugc-limiteds-game"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#ugc-limiteds-game"></use></svg>UGC Limiteds Game</a>
+          </div>
+        </details>
+        <details class="nav-menu">
+          <summary class="nav-item"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#players"></use></svg><span>Players</span></summary>
+          <div class="nav-dropdown">
+            <a href="#/players"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search"></use></svg>Player Lookup</a>
+            <a href="#/badges/me"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#doli-badges"></use></svg>DoliBadges</a>
+            <a href="#/staff"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#badge"></use></svg>Staff</a>
+          </div>
+        </details>
+        <details class="nav-menu reference-only">
+          <summary class="nav-item"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#games"></use></svg><span>Games</span></summary>
+          <div class="nav-dropdown games-dropdown">
+            <a href="#/blank/game-catalog"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#game-catalog"></use></svg>Game Catalog</a>
+            <a href="#/blank/game-table"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#game-table"></use></svg>Game Table</a>
+            <a href="#/blank/promotion-rates"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#promotion-rates"></use></svg>Promotion Rates</a>
+            <a href="#/blank/request-game"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#request-game"></use></svg>Request Game</a>
+            <a href="#/blank/developer-community-staff"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#developer-community-staff"></use></svg>Developer Community Staff</a>
+          </div>
+        </details>
+        <a class="nav-item reference-only" href="#/groups" data-route="groups"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#groups"></use></svg><span>Groups</span></a>
+        <a class="nav-item reference-only" href="#/blank/deals"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#deals"></use></svg><span>Deals</span></a>
+        <button class="nav-item" id="global-search" type="button"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#search"></use></svg><span>Search</span></button>
+        <details class="nav-menu account-menu">
+          <summary class="nav-item" aria-label="Account menu">
+            <svg class="nav-icon" id="account-icon" aria-hidden="true"><use href="./assets/icons.svg#user"></use></svg>
+            <img id="account-avatar" class="account-avatar" src="./assets/avatar-missing.svg" width="30" height="30" alt="" hidden>
+            <span id="account-label">Account</span>
+          </summary>
+          <div class="nav-dropdown">
+            <a href="#/profile/me"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#my-profile"></use></svg>My Profile</a>
+            <a href="#/blank/create-trade-ad"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#create-trade-ad"></use></svg>Create Trade Ad</a>
+            <a href="#/blank/my-trade-ads"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#my-trade-ads"></use></svg>My Trade Ads</a>
+            <a href="#/blank/trade-settings"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#trade-settings"></use></svg>My Trade Settings</a>
+            <hr class="menu-divider">
+            <a href="#/studio"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#settings"></use></svg>Profile Settings</a>
+            <a href="#/add-limiteds" class="add-limiteds-link"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#plus"></use></svg>Добавить лимитки</a>
+            <a href="#/badges/me?edit=1"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#doli-badges"></use></svg>Настроить DoliBadges</a>
+            <a href="#/add-limiteds?wishlist=1"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#catalog"></use></svg>Edit Wishlist</a>
+            <hr class="menu-divider">
+            <button type="button" id="account-button"><svg class="icon" aria-hidden="true"><use href="./assets/reference-ui.svg#logout"></use></svg><span id="account-action-label">Sign In</span></button>
+          </div>
+        </details>
+        <details class="nav-menu more-menu">
+          <summary class="nav-item"><svg class="nav-icon" aria-hidden="true"><use href="./assets/reference-navigation.svg#more"></use></svg><span>More</span></summary>
+          <div class="nav-dropdown"><button type="button" id="more-about">About this simulator</button><a href="#/staff">Our Staff</a></div>
+        </details>
+      </div>
+    </nav>
+  </header>
+  <div class="environment-bar">
+    <div class="environment-inner">
+      <span class="environment-label"><span class="status-dot"></span><span id="environment-text" role="status">Loading catalog…</span></span>
+      <button class="text-button" id="about-button" type="button">About this simulator <span aria-hidden="true">↗</span></button>
+    </div>
+  </div>
+  <main id="main" class="page" tabindex="-1">
+    <div class="loading-state" role="status"><span class="loader"></span>Loading the catalog…</div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#/catalog" aria-label="Dolimons home"><img src="./assets/dolimons-logo.svg" width="22" height="28" alt=""><span>Dolimons</span></a>
+      <p>Your collection. Your story.</p>
+      <div><a href="#/catalog">Catalog</a><a href="#/players">Players</a><a href="#/groups">Groups</a><a href="#/staff">Staff</a></div>
+    </div>
+    <p class="footer-note">Dolimons · Independent virtual portfolio simulator, not affiliated with Roblox. Virtual inventory is not real ownership.<br>Item thumbnails: Roblox. Market data is a dated external snapshot. No Roblox passwords or cookies are requested.</p>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="error-banner">Enable JavaScript to use the catalog and portfolio editor.</p></noscript>
+</body>
+</html>

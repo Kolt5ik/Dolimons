@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+.DS_Store
+coverage/
+.cache/
+.supabase/
+.temp/
+UGC/
+*.gltf
+*.obj
+*.mtl
+Fixed*_diff.png

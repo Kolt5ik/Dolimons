@@ -1,0 +1,11 @@
+project_id = "limited-studio"
+
+[functions.sync-prices]
+# This service-only endpoint validates its own private x-sync-secret header.
+verify_jwt = false
+
+[functions.avatar]
+verify_jwt = false
+
+[functions.group]
+verify_jwt = false
